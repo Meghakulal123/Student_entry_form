@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Entry Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Entry Form</h1>
+
+  <form id="studentForm">
+    <label>Student Name:</label>
+    <input type="text" id="name" required>
+
+    <label>USN / Roll No:</label>
+    <input type="text" id="usn" required>
+
+    <label>Course:</label>
+    <select id="course">
+      <option>MCA</option>
+      <option>BCA</option>
+      <option>MBA</option>
+      <option>B.Com</option>
+    </select>
+
+    <label>Phone:</label>
+    <input type="number" id="phone" required>
+
+    <label>Email:</label>
+    <input type="email" id="email" required>
+
+    <button type="submit">Add Student</button>
+  </form>
+
+  <h2>Student List</h2>
+  <table id="studentTable">
+    <tr>
+      <th>Name</th><th>USN</th><th>Course</th><th>Phone</th><th>Email</th>
+    </tr>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
